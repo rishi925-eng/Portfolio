@@ -1,0 +1,564 @@
+/* Resume Section - Premium Design */
+.resume {
+    background: var(--bg-primary);
+    position: relative;
+    overflow-x: hidden;
+}
+
+.resume-header {
+    text-align: center;
+    margin-bottom: var(--spacing-3xl);
+}
+
+.resume-header h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: var(--spacing-sm);
+}
+
+.resume-tagline {
+    font-size: 1.1rem;
+    color: var(--text-tertiary);
+    margin-bottom: var(--spacing-lg);
+}
+
+.download-resume-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 2.5rem;
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: var(--radius-lg);
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition-normal);
+    box-shadow: 0 4px 25px rgba(99, 102, 241, 0.4);
+}
+
+.download-resume-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 35px rgba(99, 102, 241, 0.5);
+}
+
+.download-icon {
+    font-size: 1.2rem;
+}
+
+.resume-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    max-width: 100%;
+    width: 100%;
+}
+
+.resume-section {
+    width: 100%;
+    max-width: 100%;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: var(--spacing-lg);
+}
+
+.section-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-lg);
+    font-size: 1.4rem;
+    color: white;
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.3);
+}
+
+.section-header h3 {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    width: 100%;
+    max-width: 100%;
+}
+
+.timeline {
+    position: relative;
+    padding-left: 2.5rem;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-full);
+    opacity: 0.5;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-xl);
+    transition: var(--transition-normal);
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -2.85rem;
+    top: 1.5rem;
+    width: 12px;
+    height: 12px;
+    background: var(--gradient-primary);
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.5);
+}
+
+.timeline-item:hover {
+    border-color: var(--border-glow);
+    transform: translateX(6px);
+    box-shadow: var(--shadow-glow);
+}
+
+.timeline-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.5rem;
+    gap: 1rem;
+    width: 100%;
+}
+
+.timeline-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    word-wrap: break-word;
+    max-width: 100%;
+}
+
+.timeline-company {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.company-icon {
+    font-size: 0.85rem;
+    color: var(--primary);
+}
+
+.timeline-period {
+    padding: 0.4rem 0.9rem;
+    background: rgba(99, 102, 241, 0.1);
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    color: var(--primary-light);
+    font-weight: 600;
+    white-space: nowrap;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.timeline-description {
+    color: var(--text-tertiary);
+    line-height: 1.7;
+    font-size: 0.9rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.timeline-achievements {
+    list-style: none;
+    margin-top: 0.75rem;
+}
+
+.timeline-achievements li {
+    display: flex;
+    align-items: start;
+    gap: 0.5rem;
+    color: var(--text-tertiary);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 0.4rem;
+}
+
+.timeline-achievements li::before {
+    content: '▹';
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.timeline-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.skill-tag {
+    padding: 0.3rem 0.7rem;
+    background: rgba(99, 102, 241, 0.1);
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    color: var(--primary-light);
+    white-space: nowrap;
+}
+
+.timeline-degree {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.4rem;
+}
+
+.timeline-grade {
+    display: inline-block;
+    padding: 0.3rem 0.7rem;
+    background: rgba(16, 185, 129, 0.1);
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    color: var(--success);
+    font-weight: 600;
+}
+
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    width: 100%;
+}
+
+.certification-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-xl);
+    padding: 1.25rem;
+    transition: var(--transition-normal);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.certification-card:hover {
+    border-color: var(--border-glow);
+    transform: translateY(-4px);
+}
+
+.cert-header {
+    display: flex;
+    align-items: start;
+    gap: 0.75rem;
+}
+
+.cert-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-lg);
+    font-size: 1.1rem;
+    color: white;
+}
+
+.cert-info h4 {
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    margin-bottom: 0.2rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.cert-issuer {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.cert-date {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 0.4rem;
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    width: 100%;
+}
+
+.achievement-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-xl);
+    padding: 1.5rem;
+    text-align: center;
+    transition: var(--transition-normal);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.achievement-card:hover {
+    border-color: var(--border-glow);
+    transform: translateY(-5px);
+}
+
+.achievement-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--gradient-primary);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.achievement-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.4rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.achievement-description {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 1024px) {
+    .resume-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 3.5rem;
+    }
+
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .certifications-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 968px) {
+    .resume-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .resume-header h2 {
+        font-size: 2.5rem;
+    }
+
+    .resume-tagline {
+        font-size: 1.05rem;
+    }
+
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .resume-header h2 {
+        font-size: 2.25rem;
+    }
+
+    .resume-tagline {
+        font-size: 1rem;
+    }
+
+    .download-resume-btn {
+        padding: 0.925rem 2.25rem;
+        font-size: 0.975rem;
+    }
+
+    .section-icon {
+        width: 52px;
+        height: 52px;
+        font-size: 1.3rem;
+    }
+
+    .section-header h3 {
+        font-size: 1.4rem;
+    }
+
+    .timeline-item {
+        padding: 1.35rem;
+    }
+
+    .timeline-title {
+        font-size: 1.15rem;
+    }
+
+    .timeline-organization {
+        font-size: 0.95rem;
+    }
+
+    .timeline-duration {
+        font-size: 0.85rem;
+    }
+
+    .timeline-description {
+        font-size: 0.925rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .resume-header h2 {
+        font-size: 2rem;
+    }
+
+    .download-resume-btn {
+        padding: 0.875rem 2rem;
+    }
+
+    .section-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .timeline {
+        padding-left: 2rem;
+    }
+
+    .timeline-item {
+        padding: 1.25rem;
+    }
+
+    .achievements-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .resume-header h2 {
+        font-size: 1.85rem;
+    }
+
+    .resume-tagline {
+        font-size: 0.975rem;
+    }
+
+    .timeline {
+        padding-left: 1.5rem;
+    }
+
+    .timeline-item {
+        padding: 1.15rem;
+    }
+
+    .timeline-item::before {
+        left: -2rem;
+        width: 12px;
+        height: 12px;
+    }
+
+    .timeline-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .download-resume-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 0.85rem 1.75rem;
+        font-size: 0.95rem;
+    }
+
+    .section-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 1.25rem;
+    }
+
+    .section-header h3 {
+        font-size: 1.25rem;
+    }
+
+    .timeline-title {
+        font-size: 1.05rem;
+    }
+
+    .timeline-organization {
+        font-size: 0.9rem;
+    }
+
+    .timeline-duration {
+        font-size: 0.825rem;
+    }
+
+    .timeline-description {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 375px) {
+    .resume-header h2 {
+        font-size: 1.65rem;
+    }
+
+    .resume-tagline {
+        font-size: 0.925rem;
+    }
+
+    .download-resume-btn {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .section-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 1.2rem;
+    }
+
+    .section-header h3 {
+        font-size: 1.15rem;
+    }
+
+    .timeline-item {
+        padding: 1rem;
+    }
+
+    .timeline-title {
+        font-size: 1rem;
+    }
+}
